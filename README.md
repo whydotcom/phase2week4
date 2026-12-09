@@ -1,16 +1,23 @@
-# React + Vite
+# Shopping Cart
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Project Overview
+Catalogue of products with shopping cart
 
-Currently, two official plugins are available:
+## Features
+Includes list of products with prices, and the ability to add and remove from a shopping cart along with 
+a cart price total and a cart item total. The add to cart feature checks for duplicate items or items with no corresponding id to the products.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+React + Vite using Javascript. 
 
-## React Compiler
+## Installation and Setup
+Open up the folder in a code viewer like VS Code, install Node.js if not already installed, use the terminal to download dependencies using the command `npm install`. Then set up the development server using `npm run dev`. After the set up, copy the url from the terminal into the browser to view the react project.  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Usage
+Click add to cart, click remove from cart.
 
-## Expanding the ESLint configuration
+## Testing
+Have done manual testing to make sure no duplicates can be added to the shopping cart, as well as added a test button to check if invalid id's are also handled. Did regression testing to make sure features remain working even after changes to code. 
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Known Limitations
+Only allows for adding and removing from shopping cart, no checkout or greater product catalogue available.
